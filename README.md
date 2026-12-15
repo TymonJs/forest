@@ -18,8 +18,10 @@ go run . -x 500 -y 300 -step 5 -runs 200 -out results.plot
 
 Add `-animate` to display a fire animation at the optimal density found by the scan.
 
-## Plot
+## Example
 
-[plot.png](./images/forest.gif)
+### Sample animation
+![animation.png](https://github.com/TymonJs/forest/blob/main/images/forest.png)
 
-[plot.png](./images/plot.png)
+### Sample plot
+![plot.png](https://github.com/TymonJs/forest/blob/main/images/plot.png)
