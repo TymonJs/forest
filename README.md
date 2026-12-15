@@ -21,7 +21,7 @@ Add `-animate` to display a fire animation at the optimal density found by the s
 ## Example
 
 ### Sample animation
-![animation.png](https://github.com/TymonJs/forest/blob/main/images/forest.png)
+![animation.png](https://github.com/TymonJs/forest/blob/main/images/forest.gif)
 
 ### Sample plot
 ![plot.png](https://github.com/TymonJs/forest/blob/main/images/plot.png)
