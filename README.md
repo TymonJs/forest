@@ -20,6 +20,6 @@ Add `-animate` to display a fire animation at the optimal density found by the s
 
 ## Plot
 
-[plot.png](file:///d%3A/ug/go/forest/plot.png)
+[plot.png](./images/forest.gif)
 
-[plot.png](file:///d%3A/ug/go/forest/plot.png)
+[plot.png](./images/plot.png)
